@@ -2,7 +2,7 @@
 title = "Antimage [pDPS]"
 description = "This build focuses on maintaining magebane tether using only daggers."
 date = 2026-02-03
-updated = 2026-07-18
+updated = 2026-11-29
 draft = false
 template = "build.html"
 
@@ -17,7 +17,7 @@ series = "warrior"
 tagline = "The magic ends here."
 keywords = "Guild Wars 2, GW2, LI, Spellbreaker"
 toc = true
-balance = "2026-07"
+balance = "2026-11"
 benchmark = "35k"
 apm = "24"
 +++
@@ -97,7 +97,7 @@ Using a CC skill can increase {{ item(id="103574") }} buff uptime. This can be a
 > 1. {{ skill(id="14355") }} (replaceable)
 > 1. {{ skill(id="14410") }} (replaceable)
 
-And you should always cast 4 of these skills before you hit the boss. As both {{ skill(id="14413") }} and {{ skill(id="14404") }} have no cast time, you may use either to maintain 5 stacks of {{ trait(id="1344") }}.
+And you should always cast 4 of these skills before you hit the boss. As both {{ skill(id="14413") }} and {{ skill(id="14404") }} have no cast time, you may use either to maintain 5 stacks of {{ trait(id="1344") }}. Functionally, {{ skill(id="14355") }} can reset {{ skill(id="45252") }} if you need to switch targets or messed up your rotation. 
 
 For the simplified rotation, you may substitute {{ skill(id="14410") }} as you are already overcapped on precision but this signet can often be used during burst windows for higher DPS which is detailed below. This also refreshes your Adrenaline in the opener and removing this will result in a lower damage ramp.
 
@@ -171,5 +171,7 @@ If you really need really need more CC or specific utilities for raid mechanics,
 
 This bench is made with ascended food, utilties and ascended gear. 
 
-## Latest Patch Changes
+## Recent Patch Changes
 This build has been updated to use Dagger/Dagger and the APM has been reduced from 31 to 24, and {{ skill(id="45160") }} has replaced {{ skill(id="14502") }}, freeing up an utility slot.
+
+The elite skill has been reworked. Functionally, this can reset {{ skill(id="45252") }} if you switched targets or messed up your rotation. 
