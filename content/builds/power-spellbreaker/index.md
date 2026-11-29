@@ -2,7 +2,7 @@
 title = "Antimage [pDPS]"
 description = "This build focuses on maintaining magebane tether using only daggers."
 date = 2026-02-03
-updated = 2026-07-18
+updated = 2026-11-29
 draft = false
 template = "build.html"
 
@@ -17,7 +17,7 @@ series = "warrior"
 tagline = "The magic ends here."
 keywords = "Guild Wars 2, GW2, LI, Spellbreaker"
 toc = true
-balance = "2026-07"
+balance = "2026-11"
 benchmark = "35k"
 apm = "24"
 +++
