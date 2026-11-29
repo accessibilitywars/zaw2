@@ -2,12 +2,13 @@
 title = "Blast and Quickness [qDPS]"
 description = "I don't have friends, I got family."
 date = 2026-06-21
+updated = 2026-11-29
 draft = false
 template = "build.html"
 
 
 [taxonomies]
-categories = ["group"]
+categories = ["group","solo"]
 tags = ["sword","pistol","power","quickness","engineer","scrapper","hot","lowphys","lowrep","lowcog"]
 authors = ["xellink"]
 specs = ["scrapper", "engineer"]
@@ -44,6 +45,9 @@ This is build has no kits and provides reliable DPS and an excessive amount of *
 	amulet="Berserker's",
 	relic="Claw") }}
 {{ trinkets(stat="Dragon's", relic="Claw") }}
+
+## Alt Weapon
+{{ rifle(stat="Berserker's", sigils=["Force", "Air"]) }}
 
 ## Consumables:
 - {{ item(id="91805", name="Cilantro Lime Sous-Vide Steak") }}
@@ -90,5 +94,14 @@ Your field skills are
 4. {{ skill(id="69565") }} (Lightning Field Leap Combo)
 5. {{ skill(id="5868") }}(Optional Elite)
 
+#### Solo Play
+
+This build has lots of sustain, self quickness, might and fury, making it an excellent open world build. Additional sustainability can be added on by changing to a more defensive relic (Mist Stranger/Zakiros).
+
 ## Benchmark
+
 The estimated DPS is provided without any infusions. 
+
+## Recent Patch Changes
+
+Rifle has been buffed in the latest patch and has been tested to be of almost equivalent damage while still providing 100% quickness uptime.
