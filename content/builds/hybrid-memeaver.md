@@ -3,7 +3,7 @@ title = "Fever (Fire-Weaver) [DPS]"
 description = "You probably shouldn't play this build 🔥"
 date = 2025-08-23
 updated = 2026-07-18
-draft = true
+draft = false
 template = "build.html"
 
 [taxonomies]
@@ -48,7 +48,7 @@ This build attempts to maximise this trait by staying in {{ skill(id="5492") }} 
 	ring1="Berserker's",
 	ring2="Berserker's",
 	amulet="Berserker's",
-	relic="Fireworks") }}
+	relic="Last Tyrant") }}
 
 - Food: {{ item(id="91805", name="Cilantro Lime Sous-Vide Steak") }} or {{ item(id="41569", name="Bowl of Sweet and Spicy Butternut Squash Soup") }}
 - Food: {{ item(id="91709") }} may have higher DPS if weakness uptime is not 100%
