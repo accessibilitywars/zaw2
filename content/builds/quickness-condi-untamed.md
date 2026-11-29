@@ -16,7 +16,7 @@ series = "ranger"
 tagline = "We are Venom."
 keywords = "Guild Wars 2, GW2, LI, untamed"
 toc = true
-balance = "2026-07"
+balance = "2026-11"
 benchmark = "27k DPS"
 apm = "60"
 
@@ -118,8 +118,4 @@ After using your 2nd Unleash Ambush -> use the skills from left to right for Axe
 > 4. Bring other pets if you need more
 
 #### Benchmark
-This bench was done with ascended food, standard utiltiies and without infusions. 
-# Changes
-
-content/builds/quickness-condi-untamed.md was changed: 
- - Hidden Barbs: This trait now causes short-bow skills to pierce.
+This bench was done with ascended food, standard utiltiies and without infusions.
