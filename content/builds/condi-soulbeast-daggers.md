@@ -17,7 +17,7 @@ series = "ranger"
 tagline = "Hybrid melee DPS build with no weapon swap."
 keywords = "Guild Wars 2, GW2, LI, soulbeast"
 toc = true
-balance = "2026-07"
+balance = "2026-11"
 benchmark = "32.5k DPS solo"
 benchmark2 = "35k DPS allies"
 apm = "46"
@@ -48,7 +48,7 @@ The juvenile bee is essential for this build and cannot be swapped out.
 
 
 #### Weapon Swap
-Weapon swap is optional but not recommended unless situationally used
+Weapon swap is situationally used
 1. Shortbow (Ranged/CC)
 
 #### Infusions
@@ -105,7 +105,3 @@ Stay merged at all times.
 * The build is benched with ascended but without infusions. You should be able to achieve 32.5k DPS with infusions at the golem.
 * For benching or if playing solo, pick {{ trait(id="2143") }}.
 * It is not possible to bench with allies unless you have a friend to assist you.
-# Changes
-
-content/builds/condi-soulbeast-daggers.md was changed: 
- - Hidden Barbs: This trait now causes short-bow skills to pierce.
