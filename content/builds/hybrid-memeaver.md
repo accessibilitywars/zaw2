@@ -3,7 +3,7 @@ title = "Fever (Fire-Weaver) [DPS]"
 description = "You probably shouldn't play this build 🔥"
 date = 2025-08-23
 updated = 2026-07-18
-draft = false
+draft = true
 template = "build.html"
 
 [taxonomies]
@@ -113,3 +113,5 @@ Currently the damage remains at 33.5k although all the other Inferno builds have
 
 content/builds/hybrid-memeaver.md was changed: 
  - Elements of Rage: Reduced the strike damage bonus from 15% to 12% in PvE only. Reduced the condition damage bonus from 10% to 7% in PvE only.
+
+Due to above status, changed to draft status due to too little damage. for further consideration if there are patch changes. 
