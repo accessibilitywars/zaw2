@@ -2,6 +2,7 @@
 title = "Gambit [aDPS]"
 description = "Designed around a few cards and a staff."
 date = 2026-07-08
+updated = 2026-11-29
 draft = false
 template = "build.html"
 
@@ -16,9 +17,9 @@ series = "thief"
 tagline = "Always play the hand you're dealt."
 keywords = "Guild Wars 2, GW2, LI, antiquary"
 toc = true
-balance = "2026-07"
-benchmark = "32k DPS"
-apm = "51-71, 30 (Non-Staff)"
+balance = "2026-11"
+benchmark = "31k DPS"
+apm = "51 (Non-Staff)"
 log = "https://dps.report/OtHq-20260708-000323_golem"
 +++
 
@@ -76,7 +77,7 @@ Using dagger/rifle with {{ skill(id="76582") }} will result in a moderate DPS in
 - {{ skill(id="30210") }} (stealth/guitar)
 - {{ skill(id="71802") }}
 
-> - <small>Hook strike is a powerful CC skill that does not require initiative to cast. This is especially efficient when {{ skill(id="76582") }} is used, giving three charges without the need for stealth.</small>
+> - <small>Hook strike is a powerful CC skill that does not require initiative to cast. This is especially efficient when {{ skill(id="76582") }} is used, giving two charges without the need for stealth.</small>
 
 #### Sustainability for Solo/OW
 
@@ -90,7 +91,8 @@ You may equip the following for extra:
 #### Benchmark 
 
 The benchmark can vary greatly depending on which stolen skills you get. The numbers are not grinded for and it is likely you will achieve higher DPS than our attempts.
-# Changes
 
-content/builds/alac-power-antiquary.md was changed: 
- - Twin Fangs: This trait now grants its critical-hit chance bonus for a duration after striking an enemy from behind or the side.
+## Recent Patch Changes
+
+- Significant nerfs were made to the Artifact skills. This results in a small DPS loss. Metal legion guitar now grants 2 stacks although this is fairly insignificant on this build. 
+- Twin Fangs: This trait now grants its critical-hit chance bonus for a duration after striking an enemy from behind or the side but has minimal effect on DPS.
