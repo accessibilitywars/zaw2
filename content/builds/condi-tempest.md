@@ -2,7 +2,7 @@
 title = "Fire Whirl [cDPS]"
 description = "A brand new spicy Fire Tempest build is great for roasted golems and friendly raid barbeques. Bring your friends, invite your neighbours."
 date = 2024-02-18
-updated = 2026-04-15
+updated = 2026-12-03
 draft = false
 template = "build.html"
 
@@ -18,7 +18,7 @@ tagline =  "'Burn, baby, burn!'"
 keywords = "Guild Wars 2, GW2, LI, Tempest"
 toc = true
 balance = "2026-07"
-benchmark = "36.3k DPS"
+benchmark = "38.3k DPS (roughly)"
 apm = "46"
 log = "https://dps.report/Ji2H-20260415-200817_golem"
 +++
@@ -52,7 +52,7 @@ This build does heavy burning damage, relying on Sigil of the Earth to inflict b
 	ring1="Viper's",
 	ring2="Sinister",
 	amulet="Sinister",
-	relic="Fractal") }}
+	relic="Last Tyrant") }}
 
 ---
 
@@ -125,8 +125,10 @@ Swap back to {{ skill(id="5492") }} as soon as it is off cooldown, and continue 
 
 {{ youtube(id="qFhtL6cnGyA") }}
 
-# Changes
+## Latest Patch Changes
 
-content/builds/condi-tempest.md was changed: 
- - Tempestuous Aria: Increased the condition damage bonus from 5% to 7% in PvE only.
- - Transcendent Tempest: Increased the condition damage bonus from 20% to 25% in PvE only.
+- Tempestuous Aria: Increased the condition damage bonus from 5% to 7%.
+- Transcendent Tempest: Increased the condition damage bonus from 20% to 25%.
+- Last Tyrant has been added to the build. 
+
+This build no longer relies on {{ item(id="100947", name="Relic of Fireworks") }} uptime. This provides higher flexibility and firepower.
