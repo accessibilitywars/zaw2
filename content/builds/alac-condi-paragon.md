@@ -2,6 +2,7 @@
 title = "AAA Blademaster [aDPS]"
 description = "AAA stands for Auto-Attack Alacrity."
 date = 2026-07-26
+updated = 2026-12-02
 draft = false
 template = "build.html"
 
@@ -16,8 +17,8 @@ series = "warrior"
 tagline = "AAA stands for Auto-Attack Alacrity."
 keywords = "Guild Wars 2, GW2, LI, Warrior, Paragon"
 toc = true
-balance = "2026-07"
-benchmark = "28.5k DPS"
+balance = "2026-11"
+benchmark = "29.5k DPS"
 apm = "40"
 log = "https://dps.report/vzZJ-20260726-172858_golem"
 +++
@@ -103,6 +104,7 @@ This build provides sizeable group barrier and frequent applications of group st
 #### DPS Rotation
 Use the following
 1. {{ skill(id="80203") }} (⚔ Burst)
+    * Double cast using {{ skill(id="14355") }}
 1. {{ skill(id="14498") }} (⚔ 4)
 1. {{ skill(id="80247") }} (⚔ 3)
 1. {{ skill(id="14413") }}
@@ -143,7 +145,6 @@ Longbow provides additional ranged damage uptime and CC options.
 
 This bench is done with ascended gear, food, utilities and no infusions.
 
-# Changes
+## Latest Patch Changes
 
-content/builds/alac-condi-paragon.md was changed: 
- - Signet of Rage: This skill now grants 10 adrenaline and recharges weapon burst skills. Reduced the cooldown from 40 seconds to 30 seconds in PvE only, reduced the boon durations from 25 seconds to 10 seconds, and increased the might stacks from 5 to 20 in PvE only.
+Signet of Rage: This skill now recharges weapon burst skills and is integrated into the rotation. It provides an addition ~1k DPS from the previous rotation. 
