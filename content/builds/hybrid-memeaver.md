@@ -2,14 +2,14 @@
 title = "Fever (Fire-Weaver) [DPS]"
 description = "You probably shouldn't play this build 🔥"
 date = 2025-08-23
-updated = 2026-07-18
+updated = 2026-12-03
 draft = false
 template = "build.html"
 
 [taxonomies]
 categories = ["group"]
 tags = ["power","condi","hybrid","elementalist","weaver","pof","lowcog","lowrep"]
-authors = ["scooby", "xellink"]
+authors = ["scooby", "xellink", ""]
 specs = ["weaver","elementalist"]
 
 [extra]
@@ -17,8 +17,8 @@ series = "elementalist"
 tagline = "Ive Got A Fever And The Only Prescription Is More Cowbell!"
 keywords = "Guild Wars 2, GW2, LI, Elementalist, Weaver"
 toc = true
-balance = "2026-07"
-benchmark = "33.5k DPS"
+balance = "2026-11"
+benchmark = "36.4k DPS"
 apm = "48"
 +++
 
@@ -34,7 +34,7 @@ This build is the Weaver alternative for Inferno Elementalist. With the addition
 > 2. Multiple reset phases (e.g. All the EOD Strikes)
 > 3. You do not own HoT or VoE
 
-This build attempts to maximise this trait by staying in {{ skill(id="5492") }} as much as possible while, while phase resets allow you to reset your opener, triggering {{ trait(id="2131") }}. Although this is a power build, there is a ramp-up time. 
+This build attempts to maximise this trait by staying in {{ skill(id="5492") }} as much as possible while, while phase resets allow you to reset your opener, triggering {{ trait(id="2131") }}. Although this is a power build, there is a ramp-up time. Consider playing core elementalist.
 
 ## Gearing
 
@@ -101,17 +101,11 @@ Use Fire-only skills and utilities while you are attuned to 🌩️/🔥 or 🔥
 - <small>Additional CC can be done, for example attuning to water and bringing arcane wave, but these will result in a massive drop in DPS.</small>
 
 ## Benching
-- <small>The bench is done without infusions and ordinary power food. You can easily surpass 34k with optimisations.</small>
-- <small>You can surpass 35k if you delay Primordial Stance charges till when the boss is below 50% health, this is a golem gimmick and serves at most minimal effectiveness on actual fights.</small>
+- <small>The bench is done without infusions and ordinary power food. You can easily surpass 36k with optimisations.</small>
+- <small>You can surpass 37k if you delay Primordial Stance charges till when the boss is below 50% health, this is a golem gimmick and serves at most minimal effectiveness on actual fights.</small>
 
 ## Latest Patch Changes
 
-Inferno was buffed by a small amount. This build minimally benefited from superior elements and lost a lot from the damage buff transferred away from Swift Revenge. Elements of Rage was buffed heavily but this had minimal impact on the build.
-
-Currently the damage remains at 33.5k although all the other Inferno builds have seen substantial damage increases. This build is kept in the repository for players who do not own HoT or VoE. Consider playing core elementalist.
-# Changes
-
-content/builds/hybrid-memeaver.md was changed: 
- - Elements of Rage: Reduced the strike damage bonus from 15% to 12% in PvE only. Reduced the condition damage bonus from 10% to 7% in PvE only.
-
-Due to above status, changed to draft status due to too little damage. for further consideration if there are patch changes. 
+- Inferno was buffed in July. 
+- Last Tyrant has been added to the build which significantly increased DPS.
+- Elements of Rage: Reduced the strike damage bonus from 15% to 12%. Reduced the condition damage bonus from 10% to 7%.
