@@ -2,7 +2,7 @@
 title = "Dual Blademaster [cDPS]"
 description = "Auto-Attack Condition Paragon"
 date = 2025-11-02
-updated = 2026-07-16
+updated = 2026-12-02
 draft = false
 template = "build.html"
 
@@ -17,8 +17,8 @@ series = "warrior"
 tagline = "I am the bone of my sword."
 keywords = "Guild Wars 2, GW2, LI, Warrior, Paragon"
 toc = true
-balance = "2026-07"
-benchmark = "37.1k DPS"
+balance = "2026-11"
+benchmark = "38.2k DPS"
 apm = "26"
 +++
 
@@ -102,6 +102,7 @@ This build has a lot of auto attacks.
 #### Skill Priority
 Use the following off-cooldown
 > 1. {{ skill(id="80203") }} (⚔ Burst)
+>     * Double cast using {{ skill(id="14355") }}
 > 1. {{ skill(id="14498") }} (⚔ 4)
 > 1. {{ skill(id="80247") }} (⚔ 3)
 > 1. {{ skill(id="14413") }}
@@ -125,9 +126,6 @@ Longbow provides additional ranged damage uptime and CC options.
 > 7. Use **Relic of the Mistfire** for life siphon and additional damage
 > 8. Use {{ skill(id="76562") }} in emergencies
 
-## Latest patch changes
-- Sword has been reworked.
-# Changes
+## Latest Patch Changes
 
-content/builds/hybrid-paragon.md was changed: 
- - Signet of Rage: This skill now grants 10 adrenaline and recharges weapon burst skills. Reduced the cooldown from 40 seconds to 30 seconds in PvE only, reduced the boon durations from 25 seconds to 10 seconds, and increased the might stacks from 5 to 20 in PvE only.
+Signet of Rage: This skill now recharges weapon burst skills and is integrated into the rotation. It provides an addition ~1k DPS from the previous rotation. 
