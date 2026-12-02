@@ -2,7 +2,7 @@
 title = "Inferno Bastion [aDPS]"
 description = "Press everything off cooldown in Fire Attunement, now with Alacrity"
 date = 2026-05-04
-updated = 2026-10-25
+updated = 2026-12-03
 draft = false
 template = "build.html"
 
@@ -17,8 +17,8 @@ series = "elementalist"
 tagline = "I am become Fire, destroyer of raids."
 keywords = "Guild Wars 2, GW2, LI, Elementalist, Tempest"
 toc = true
-balance = "2026-07"
-benchmark = "31.5k DPS"
+balance = "2026-11"
+benchmark = "32.5k DPS (roughly)"
 apm = "48"
 log = "https://dps.report/SN6P-20260415-202649_golem"
 +++
@@ -114,7 +114,9 @@ Return to {{ skill(id="5492") }} as soon as you are able to.
 
 {{ youtube(id="8RTny-z2BaQ") }}
 
-# Changes
+## Changes
 
-content/builds/hybrid-alac-tempest.md was changed: 
- - Tempestuous Aria: Increased the condition damage bonus from 5% to 7% in PvE only.
+- Tempestuous Aria: Increased the condition damage bonus from 5% to 7% in PvE only.
+- Last Tyrant has been added to the build. 
+
+This build no longer relies heavily on landing {{ skill(id="5497") }} (Focus Fire 4) to maintain {{ item(id="100947", name="Relic of Fireworks") }} uptime. This provides higher flexibility and firepower. 
