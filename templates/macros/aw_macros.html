@@ -31,7 +31,10 @@
 {%- if config.extra.offline %}{% set uglyurls = true %}{% endif %}
 	{%- if page.extra.benchmark or page.extra.apm -%}
 	  <span style="float: right;"><h3>
-        {%- if page.extra.benchmark -%}<div>{{ page.extra.benchmark }}</div>{%- endif -%}
+        {%- if page.extra.benchmark -%}<div
+           {%- if 'roughly' in page.extra.benchmark %} style='color: orange;'{%- else %} style='color: LightGreen;'{%- endif -%}
+        >{{ page.extra.benchmark }}</div>{%- endif -%}
+        {%- if 'roughly' in page.extra.benchmark -%}</span>{%- endif -%}
         {%- if page.extra.benchmark2 %}<div style="font-size: 0.7em;">&nbsp;{{ page.extra.benchmark2 }}</div>{%- endif -%}
         {%- if page.extra.apm -%}<div>{{ page.extra.apm }}&nbsp;APM</div>{%- endif -%}
 	</h3></span>
@@ -44,7 +47,9 @@
 {%- if config.extra.offline %}{% set uglyurls = true %}{% endif %}
 		{%- if page.extra.benchmark or page.extra.apm -%}
 		  <span style="max-width: 8em; float: right;"><h3>
-            {%- if page.extra.benchmark -%}<div>{{ page.extra.benchmark }}</div>{%- endif -%}
+            {%- if page.extra.benchmark -%}<div
+              {%- if 'roughly' in page.extra.benchmark %} style='color: orange;'{%- else %} style='color: LightGreen;'{%- endif -%}
+            >{{ page.extra.benchmark }}</div>{%- endif -%}
             {%- if page.extra.benchmark2 %}<div style="font-size: 0.7em;">&nbsp;{{ page.extra.benchmark2 }}</div>{%- endif -%}
             {%- if page.extra.apm -%}<div>{{ page.extra.apm }}&nbsp;APM</div>{%- endif -%}
 		</h3></span>
