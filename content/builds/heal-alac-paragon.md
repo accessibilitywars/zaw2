@@ -7,7 +7,7 @@ draft = false
 template = "build.html"
 
 [taxonomies]
-categories = ["solo", "group"]
+categories = ["group"]
 tags = ["staff","heal","alacrity","warrior","paragon","voe","lowcog","lowphys","lowrep"]
 authors = ["xellink"]
 specs = ["paragon","warrior"]
