@@ -58,6 +58,7 @@ This build does heavy burning damage, relying on Sigil of the Earth to inflict b
 
 - Food: {{ item(name="Fishy Rice Bowl") }}
 - Enhancement: {{ item(name="Toxic Tuning Crystal") }}
+- You may use {{ item(id="100947") }} which is an almost-equivalent alternative. Last Tyrant provides higher flexibility and firepower.
 
 ## Build
 
