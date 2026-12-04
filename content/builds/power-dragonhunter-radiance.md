@@ -6,7 +6,7 @@ draft = false
 template = "build.html"
 
 [taxonomies]
-categories = ["group","solo"]
+categories = ["group"]
 tags = ["hammer","power","guardian","dragonhunter","hot","lowcog","lowphys","lowrep"]
 authors = ["NonEuclideanOtter"]
 specs = ["dragonhunter", "guardian"]
