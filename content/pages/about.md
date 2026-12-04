@@ -24,12 +24,14 @@ To get involved, any of the following is very helpful:
 
 # The Crew
 
-- berdandy - _code/site/tools, discord, builds_
-- scooby - _builds_ 
-- masel - _builds_
-- xellink - _builds_
-- xmidsummerdreams - _discord_
-- bunny - _discord_
+- berdandy - code/site/tools, discord, [builds](https://aw2.help/authors/berdandy/)
+- scooby - [builds](https://aw2.help/authors/scooby/)
+- xellink - [builds](https://aw2.help/authors/xellink/)
+- shinokage - [builds](https://aw2.help/authors/shinokage/)
+- Lalmatia - [builds](https://aw2.help/authors/lalmatia/)
+- masel - [builds](https://aw2.help/authors/masel/)
+- xmidsummerdreams - discord
+- bunny - discord
 
 ... and various other contributors
 
