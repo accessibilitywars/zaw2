@@ -6,7 +6,7 @@ draft = false
 template = "build.html"
 
 [taxonomies]
-categories = ["group"]
+categories = ["group","solo"]
 tags = ["heal","alacrity","elementalist","tempest","hot","jw","lowcog","lowrep"]
 authors = ["scooby"]
 specs = ["tempest","elementalist"]
@@ -16,8 +16,8 @@ series = "elementalist"
 tagline = "POV bro still aura farming all the way in Tyria"
 keywords = "Guild Wars 2, GW2, LI, Elementalist, Tempest"
 toc = true
-balance = "2026-07"
-benchmark = "11.5k DPS"
+balance = "2026-11"
+benchmark = "12.1k DPS"
 apm = "68"
 log = "https://dps.report/9khY-20250815-231307_golem"
 +++
@@ -173,10 +173,6 @@ If you are in a fight where lots of condition cleanse is required (i.e Slothasau
 
 {{ youtube(id="kIMeGfEenAU") }}
 
-# Latest Patch Changes
-- Inferno: Increased the power scaling from 7.5% to 8.25% in PvE only.
-# Changes
-
-content/builds/heal-alac-tempest.md was changed: 
- - Wildfire: Reduced the burning duration from 3 seconds to 2.5 seconds in PvE only.
- - Dust Storm: This skill can now damage the same enemy only once per attack interval.
+## Latest Patch Changes
+- Inferno: Increased the power scaling from 7.5% to 8.25%.
+- Staff has been buffed and can be considered as an alternative with higher healing capability but lower damage potential.
