@@ -17,10 +17,10 @@ series = "elementalist"
 tagline =  "'Burn, baby, burn!'"
 keywords = "Guild Wars 2, GW2, LI, Tempest"
 toc = true
-balance = "2026-07"
-benchmark = "38.3k DPS (roughly)"
+balance = "2026-11"
+benchmark = "37.9k DPS"
 apm = "46"
-log = "https://dps.report/Ji2H-20260415-200817_golem"
+log = "https://dps.report/kQFp-20261203-201632_golem"
 +++
 
 ## Notes
