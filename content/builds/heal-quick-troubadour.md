@@ -6,7 +6,7 @@ updated = 2026-11-16
 template = "build.html"
 
 [taxonomies]
-categories = ["solo","group"]
+categories = ["group"]
 tags = ["rifle","heal","quickness","mesmer","troubadour","voe", "soto","lowphys","lowrep","lowrcog"]
 authors = ["xellink"]
 specs = ["troubadour", "mesmer"]
