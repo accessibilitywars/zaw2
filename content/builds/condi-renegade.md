@@ -16,8 +16,8 @@ series = "revenant"
 tagline = "Easier Condi Renegade without charged mists."
 keywords = "Guild Wars 2, GW2, condi, renegade"
 toc = true
-balance = "2026-07"
-benchmark = "37.4k DPS"
+balance = "2026-11"
+benchmark = "37.6k DPS"
 apm="63"
 log = "https://dps.report/e8TJ-20261012-230131_golem"
 +++
@@ -133,8 +133,5 @@ The second method is related to gear, as you can equip infusions in ascended/leg
 
 {{ youtube(id="bB41UrYg8yE") }}
 
-# Changes
-
-content/builds/condi-renegade.md was changed: 
- - Lasting Legacy: Reduced the strike damage per stack from 5% to 4% in PvE only.
- - Gladiator's Defense: This skill has been reworked. Break stun and block incoming attacks. After which, the conduit also retaliates with an attack to nearby enemies. During the blocking phase, if an attack is blocked, the retaliation attack deals increased damage and inflicts weakness. If Legendary Dwarf Stance is equipped, gain aegis after blocking.
+# Recent Patch Changes
+ - Lasting Legacy: Reduced the strike damage per stack from 5% to 4% in PvE only, but results in only minimal DPS loss on this build. Due to being more accustomed to the build, the benchmark has been updated to be 200 DPS higher this patch. 
