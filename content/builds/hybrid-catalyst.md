@@ -2,7 +2,7 @@
 title = "Exothermic Stimulus[DPS]"
 description = "Yet another Elementalist build where you camp a single element and faceroll your keyboard."
 date = 2025-08-22
-draft = false
+draft = true
 template = "build.html"
 
 [taxonomies]
