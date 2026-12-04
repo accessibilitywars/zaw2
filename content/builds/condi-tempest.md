@@ -9,7 +9,7 @@ template = "build.html"
 [taxonomies]
 categories = ["group"]
 tags = ["condi","elementalist","tempest","hot","soto","lowcog"]
-authors = ["scooby"]
+authors = ["scooby","xellink","Lalmatia"]
 specs = ["tempest", "elementalist"]
 
 [extra]
