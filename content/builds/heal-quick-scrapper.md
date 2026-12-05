@@ -82,7 +82,7 @@ Your Combo field skills are
 8. {{ skill(id="71882") }} (Dark)
 9. {{ skill(id="71870") }} (Fire)
 10. {{ skill(id="31248") }} (Fire)
-11. {{ trait(id="29739") }} (Light)
+11. {{ skill(id="29739") }} (Light)
 
 Your Blast skills are 
 1. {{ skill(id="31248") }} 
