@@ -17,7 +17,7 @@ series = "revenant"
 tagline = "Heralding the start of a new raid experience"
 keywords = "Guild Wars 2, GW2, LI, Herald"
 toc = true
-balance = "2026-07"
+balance = "2026-11"
 benchmark = "31.6k DPS"
 apm = "38"
 +++
@@ -79,8 +79,3 @@ If you do not want to weapon swap, your CC skills are:
 ## Video
 
 {{ youtube(id="m5aNd6PqeYQ") }}
-
-# Changes
-
-content/builds/power-herald.md was changed: 
- - Gladiator's Defense: This skill has been reworked. Break stun and block incoming attacks. After which, the conduit also retaliates with an attack to nearby enemies. During the blocking phase, if an attack is blocked, the retaliation attack deals increased damage and inflicts weakness. If Legendary Dwarf Stance is equipped, gain aegis after blocking.
