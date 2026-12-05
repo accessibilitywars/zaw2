@@ -17,7 +17,7 @@ series = "revenant"
 tagline = "Same same but different"
 keywords = "Guild Wars 2, GW2, LI, Herald"
 toc = true
-balance = "2026-07"
+balance = "2026-11"
 benchmark = "27.1k DPS"
 apm = "47"
 +++
@@ -78,8 +78,3 @@ Your CC skills are:
 ## Video
 
 {{ youtube(id="MuG18oCVUQQ") }}
-
-# Changes
-
-content/builds/quickness-power-herald.md was changed: 
- - Gladiator's Defense: This skill has been reworked. Break stun and block incoming attacks. After which, the conduit also retaliates with an attack to nearby enemies. During the blocking phase, if an attack is blocked, the retaliation attack deals increased damage and inflicts weakness. If Legendary Dwarf Stance is equipped, gain aegis after blocking.
