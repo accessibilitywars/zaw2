@@ -17,7 +17,7 @@ series = "elementalist"
 tagline = "A storm is coming."
 keywords = "Guild Wars 2, GW2, LI, Elementalist, Tempest"
 toc = true
-balance = "2026-07"
+balance = "2026-11"
 benchmark = "36.8k DPS"
 apm = "59"
 log = "https://dps.report/O0FR-20260716-230859_golem"
@@ -130,8 +130,7 @@ Immediately after {{ skill(id="29719") }}.
 
 {{ youtube(id="YhgYxdda344") }}
 
-# Changes
+## Latest Patch Changes
 
-content/builds/power-tempest.md was changed: 
- - Tempestuous Aria: Increased the condition damage bonus from 5% to 7% in PvE only.
- - Transcendent Tempest: Increased the condition damage bonus from 20% to 25% in PvE only.
+Tempestuous Aria: Increased the condition damage bonus from 5% to 7%.
+Transcendent Tempest: Increased the condition damage bonus from 20% to 25%.
