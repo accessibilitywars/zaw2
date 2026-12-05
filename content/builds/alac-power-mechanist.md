@@ -14,10 +14,10 @@ specs = ["mechanist", "engineer"]
 
 [extra]
 series = "engineer"
-tagline = "Babe, si Optimum Pride Œœœœœ"
+tagline = "Babe, si Optimum Pride, Oh!"
 keywords = "Guild Wars 2, GW2, LI, Mechanist"
 toc = true
-balance = "2026-07"
+balance = "2026-11"
 benchmark = "26.5k DPS"
 apm = "24"
 log = "https://dps.report/atzo-20240519-221326_golem"
