@@ -19,21 +19,21 @@ toc = true
 balance = "2026-11"
 +++
 
-This is a low-intensity healing build, offering all the essential of a full-fledged healer with an additional perk of superspeed. There are no kits in this build. Barriers increase the leeway to respond to damage sources and the build consistently supplies this. The build maintains 8-9 boons by itself. The biggest downside is missing Fury in exchange for extra Barrier via {{ trait(id="1854") }}. Fury is often provided by other players and the workarounds to provide fury without kits is described below.
+This is a low-intensity healing build, offering all the essential of a full-fledged healer with an additional perk of superspeed. There are no kits in this build. Barriers increase the leeway to respond to damage sources and the build consistently supplies this. The build maintains 8-9 boons by itself. The biggest downside is missing Fury in exchange for extra Barrier via {{ trait(id="1854") }}, thus wasting a relic slot. If your squad has enough Fury, bring {{ item(id="101268") }} for a massive amount of heals.
 
 ---
 
 ## Gearing
 {{ shortbow(stat="Magi's", sigils=["Transference", "Water"]) }}
 {{ medium(stat="Harrier's", rune="Monk") }}
-{{ trinkets(stat="Giver's", relic="Karakosa") }}
+{{ trinkets(stat="Giver's", relic="Midnight King") }}
 
 > <small>Important Notes:</small> 
 > * <small>You may swap around between Harrier's (least toughness), Minstrel's (more toughness), and Giver's (most toughness) stats to finesse toughness.</small>
 > * <small>Aim to have more as a tank and less as a backup tank.</small>
 > * <small>Consider switching weapons when tanking (mace/shield).</small>
 > * <small>**Vigor** and **Swiftness** are provided by {{ skill(id="5868") }}, swap this out when using {{ skill(id="5802") }} -> {{ skill(id="50444") }}<small>
-> * <small>**Fury** is missing in this build. You may rely on your boon DPS to provide it or use {{ item(id="101139") }}.<small>
+> * <small>**Fury** is often provided by other players. If your squad has enough Fury, bring {{ item(id="101268") }} for a massive amount of heals.<small>
 
 ---
 
@@ -78,11 +78,10 @@ Your Combo field skills are
 4. {{ skill(id="30264") }} (Water)
 5. {{ skill(id="56920") }} (Lightning)
 6. {{ skill(id="30101") }} (Lightning)
-7. {{ skill(id="31167") }} (Lightning)
-8. {{ skill(id="71882") }} (Dark)
-9. {{ skill(id="71870") }} (Fire)
-10. {{ skill(id="31248") }} (Fire)
-11. {{ skill(id="29739") }} (Light)
+7. {{ skill(id="71882") }} (Dark)
+8. {{ skill(id="71870") }} (Fire)
+9. {{ skill(id="31248") }} (Fire)
+10. {{ skill(id="29739") }} (Light)
 
 Your Blast skills are 
 1. {{ skill(id="31248") }} 
@@ -117,7 +116,7 @@ Your Blast skills are
 
 #### Crowd Control
 
-- {{ skill(id="31167") }}
+- {{ skill(id="6161") }}
 - {{ skill(id="31248") }}
 - {{ skill(id="71888") }}
 - {{ skill(id="30264") }} (Electrified Net)
