@@ -109,3 +109,7 @@ Ensure all charges of {{ skill(id="9089") }} (Torch 4) has been expended before 
 2. {{ skill(id="45402") }} (Axe 3)
 
 * <small>Although you do not need boon duration, there is minimal harm in taking some.</small>
+
+## Benchmark
+
+The benchmark is performed with ascended food, without cilantro lifesteal effect and without infusions, leaving room for further optimisations. 
