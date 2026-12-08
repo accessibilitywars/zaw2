@@ -100,9 +100,7 @@ Use all your damage skills off-cooldown:
 > 2. {{ skill(id="62602") }} (F3)
 > 3. {{ skill(id="10232") }}
 
-Bring another weapon if you need more CC
-
-If even more CC is required, replace {{ skill(id="24755") }} with {{ skill(name="Signet of Humility") }}. {{ skill(name="Signet of Humility") }} is one of the largest CC skills in the game, doing 600 breakbar damage, and should be prioritised above all other CC skills if you have brought it.
+Bring another weapon if you need more CC. If even more CC is required, replace {{ skill(id="24755") }} with {{ skill(name="Signet of Humility") }}.
 
 ## Sustainability
 
