@@ -38,7 +38,14 @@ The downside of this build is the relatively high APM and repetitive button pres
 {{ heavy(stat="Viper's", rune="Trapper") }}
 {{ pistol_main(stat="Viper's", sigil="Bursting") }}
 {{ pistol_off(stat="Viper's", sigil="Smoldering") }}
-{{ trinkets(ring1="Viper's", ring2="Viper's", accessory1="Viper's", accessory2="Viper's", back="Viper", amulet="Viper's", relic="Last Tyrant") }}
+    {{ trinkets(
+    back="Viper's",
+    accessory1="Viper's",
+    accessory2="Viper's",
+    ring1="Viper's",
+    ring2="Viper's",
+    amulet="Viper's",
+    relic="Last Tyrant") }}
 
 - Food: {{ item(id="91878", name="Cilantro and Cured Meat Flatbread") }} OR {{ item(name="Plate of Beef Rendang") }}
 - Enhancement: {{ item(name="Magnanimous Tuning Crystal") }} 
