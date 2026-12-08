@@ -89,12 +89,12 @@ Start with your Weapon Skills from left to right, the order is not particularly 
 
 Ensure all charges of {{ skill(id="9089") }} (Torch 4) has been expended before starting the DPS rotation. 
 
-> 1. {{ skill(id="44364") }}
->     * {{ skill(id="40635") }} (T2)
->     * {{ skill(id="40015") }} (T4)
->     * {{ skill(id="42898") }} (T5)
->     * {{ skill(id="41258") }} (Spam T1 till you are out of pages)
-> 1. Repeat your opener:
+> 1. **{{ skill(id="44364") }}**
+>     * **C2: Igniting Burst** (T2)
+>     * **C4: Scorched Aftermath** (T4)
+>     * **Epi: Ashes of the Just** (T5)
+>     * **C1: Searing Spell** (Spam 1 till you are out of pages)
+> 1. **Repeat your opener:**
 >     * {{ skill(id="29965") }} (Elite)
 >     * skill(id="40624") }} (Axe 2)
 >     * skill(id="9104") }}➜{{ skill(id="9089") }} (Torch 4)
@@ -112,10 +112,11 @@ Ensure all charges of {{ skill(id="9089") }} (Torch 4) has been expended before 
 
 ---
 
-1. {{ skill(id="42449") }} (T3) 
+1. **C3: Heated Rebuke** (T3) 
 2. {{ skill(id="45402") }} (Axe 3)
 
-* <small>Although you do not need boon duration, there is minimal harm in taking some.</small>
+* <small>**C3: Heated Rebuke** is a powerful pull.</small>
+* <small>You may bring another weapon if you need more CC.</small>
 
 ## Benchmark
 
