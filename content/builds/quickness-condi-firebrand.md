@@ -121,3 +121,7 @@ Ensure all charges of {{ skill(id="9089") }} (Torch 4) has been expended before 
 ## Benchmark
 
 The benchmark is performed with ascended gear, without cilantro lifesteal effect and without infusions, leaving room for further optimisations. 
+
+## Latest Patch Changes
+
+The build was nerfed in Dec 2026. Although the guide was written before the balance patch, the benchmark was achieved after the balance patch. 
