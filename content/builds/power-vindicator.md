@@ -120,3 +120,8 @@ content/builds/power-vindicator.md was changed:
  - Forerunner of Death: This trait has been moved to the master tier, replacing Reaver's Curse.
  - Friend of the Luxons: This is a new grandmaster trait. Gain the ability to use the Archemorus's Strike skill, which knocks down and deals damage to nearby enemies. Gain increased strike damage after using a Luxon skill.
  - Gladiator's Defense: This skill has been reworked. Break stun and block incoming attacks. After which, the conduit also retaliates with an attack to nearby enemies. During the blocking phase, if an attack is blocked, the retaliation attack deals increased damage and inflicts weakness. If Legendary Dwarf Stance is equipped, gain aegis after blocking.
+
+# Changes
+
+content/builds/power-vindicator.md was changed: 
+ - Forerunner of Death: Reduced the damage increase from 25% to 20% in PvE only.
