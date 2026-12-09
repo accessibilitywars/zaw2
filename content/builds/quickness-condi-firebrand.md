@@ -124,4 +124,4 @@ The benchmark is performed with ascended gear, without cilantro lifesteal effect
 
 ## Latest Patch Changes
 
-The build was nerfed in Dec 2026. Although the guide was written before the balance patch, the benchmark was achieved after the balance patch. 
+The build was nerfed in Dec 2026. Although the guide was written before the balance patch, the equivalent benchmark was reproduced after the balance patch. 
