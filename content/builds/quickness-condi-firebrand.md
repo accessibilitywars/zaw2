@@ -36,8 +36,8 @@ The downside of this build is the relatively high APM and repetitive button pres
 ---
 
 {{ heavy(stat="Viper's", rune="Trapper") }}
-{{ pistol_main(stat="Viper's", sigil="Bursting") }}
-{{ pistol_off(stat="Viper's", sigil="Smoldering") }}
+{{ axe_main(stat="Viper's", sigil="Bursting") }}
+{{ torch_off(stat="Viper's", sigil="Smoldering") }}
     {{ trinkets(
     back="Viper's",
     accessory1="Viper's",
@@ -96,9 +96,9 @@ Ensure all charges of {{ skill(id="9089") }} (Torch 4) has been expended before 
 >     * **C1: Searing Spell** (Spam 1 till you are out of pages)
 > 1. **Repeat your opener:**
 >     * {{ skill(id="29965") }} (Elite)
->     * skill(id="40624") }} (Axe 2)
->     * skill(id="9104") }}➜{{ skill(id="9089") }} (Torch 4)
->     * skill(id="45402") }} (Axe 3)
+>     * {{ skill(id="40624") }} (Axe 2)
+>     * {{ skill(id="9104") }}➜{{ skill(id="9089") }} (Torch 4)
+>     * {{ skill(id="45402") }} (Axe 3)
 >     * {{ skill(id="9088") }} (Torch 5)
 >     * Simultaneously cast your mantra skills during the opener
 > 1. Use Autos until Dormant Justice➜{{ skill(id="44364") }}
@@ -120,4 +120,4 @@ Ensure all charges of {{ skill(id="9089") }} (Torch 4) has been expended before 
 
 ## Benchmark
 
-The benchmark is performed with ascended food, without cilantro lifesteal effect and without infusions, leaving room for further optimisations. 
+The benchmark is performed with ascended gear, without cilantro lifesteal effect and without infusions, leaving room for further optimisations. 
